@@ -1,0 +1,7 @@
+size,bedrooms,location,price
+1000,2,CityA,200000
+1200,3,CityB,250000
+1500,3,CityA,300000
+1800,4,CityC,350000
+2000,4,CityB,400000
+2200,5,CityA,450000
